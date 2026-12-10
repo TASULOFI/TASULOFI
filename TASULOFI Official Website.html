@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TASULOFI | Official Website</title>
+<meta name="claude:search" content="Official website of TASULOFI, a lofi music artist. A dark, dreamy single page with an animated equalizer, buttons to listen on Spotify, Apple Music, YouTube Music and Amazon Music, and links to follow on YouTube, Instagram, Facebook, Threads and Snapchat. Similar to a link-in-bio or artist landing page.">
+<meta name="description" content="Lofi vibes and heart-touching melodies by TASULOFI. Listen and follow on every platform.">
+<style>
+:root{
+  --bg:#f6f2ff;--surface:#ffffff;--line:#e3daf7;--text:#1d1535;--muted:#6b5f8c;
+  --a1:#6d3fd4;--a2:#d6477f;--glow:rgba(109,63,212,.18);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f0b1e;--surface:#1a1433;--line:#2e2455;--text:#f3eefe;--muted:#a79bc9;
+    --a1:#b794f6;--a2:#f6a5c0;--glow:rgba(183,148,246,.22);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f0b1e;--surface:#1a1433;--line:#2e2455;--text:#f3eefe;--muted:#a79bc9;
+  --a1:#b794f6;--a2:#f6a5c0;--glow:rgba(183,148,246,.22);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  line-height:1.5;min-height:100vh;
+  background-image:radial-gradient(60rem 30rem at 50% -10%,var(--glow),transparent 70%);
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 48px}
+.hero{text-align:center;padding:64px 0 36px}
+.eq{display:flex;justify-content:center;align-items:flex-end;gap:5px;height:44px;margin-bottom:22px}
+.eq i{display:block;width:6px;border-radius:3px;background:linear-gradient(var(--a1),var(--a2));height:10px;animation:bounce 1.2s ease-in-out infinite}
+.eq i:nth-child(2){animation-delay:-.9s}.eq i:nth-child(3){animation-delay:-.6s}
+.eq i:nth-child(4){animation-delay:-.3s}.eq i:nth-child(5){animation-delay:-.75s}
+.eq i:nth-child(6){animation-delay:-.45s}.eq i:nth-child(7){animation-delay:-.15s}
+@keyframes bounce{0%,100%{height:8px}50%{height:42px}}
+h1{
+  margin:0;font-size:clamp(2.6rem,12vw,4.4rem);letter-spacing:.14em;font-weight:800;
+  background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.tag{margin:14px auto 0;max-width:30rem;color:var(--muted);font-size:1.05rem}
+.cta{display:inline-block;margin-top:26px;padding:13px 28px;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;
+  background:linear-gradient(90deg,var(--a1),var(--a2));box-shadow:0 8px 28px var(--glow)}
+h2{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:38px 0 14px;font-weight:700}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+a.card{
+  display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:16px;text-decoration:none;color:var(--text);
+  background:var(--surface);border:1px solid var(--line);transition:transform .15s,border-color .15s,box-shadow .15s;
+}
+a.card:hover,a.card:focus-visible{transform:translateY(-2px);border-color:var(--a1);box-shadow:0 8px 24px var(--glow);outline:none}
+.ic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:#fff;background:linear-gradient(135deg,var(--a1),var(--a2))}
+.nm{font-weight:600;line-height:1.2}.sub{display:block;font-size:.78rem;color:var(--muted);font-weight:400}
+.about{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;color:var(--muted)}
+.about b{color:var(--text)}
+footer{text-align:center;margin-top:44px;color:var(--muted);font-size:.85rem}
+@media (max-width:420px){.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.eq i{animation:none;height:24px}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <h1>TASULOFI</h1>
+    <p class="tag">Lofi vibes and heart-touching melodies. Sunao, mehsoos karo.</p>
+    <a class="cta" href="#listen">Listen now</a>
+  </header>
+
+  <main>
+    <section id="listen">
+      <h2>Listen</h2>
+      <div class="grid">
+        <a class="card" href="https://open.spotify.com/search/TASULOFI" target="_blank" rel="noopener"><span class="ic">S</span><span class="nm">Spotify<span class="sub">Stream TASULOFI</span></span></a>
+        <a class="card" href="https://music.apple.com/search?term=TASULOFI" target="_blank" rel="noopener"><span class="ic">A</span><span class="nm">Apple Music<span class="sub">Stream TASULOFI</span></span></a>
+        <a class="card" href="https://music.youtube.com/search?q=TASULOFI" target="_blank" rel="noopener"><span class="ic">YM</span><span class="nm">YouTube Music<span class="sub">Stream TASULOFI</span></span></a>
+        <a class="card" href="https://music.amazon.in/artists/B0HB5YNNNY/tasulofi?marketplaceId=A21TJRUUN4KGV&amp;musicTerritory=IN" target="_blank" rel="noopener"><span class="ic">Am</span><span class="nm">Amazon Music<span class="sub">Stream TASULOFI</span></span></a>
+      </div>
+    </section>
+
+    <section id="follow">
+      <h2>Watch &amp; Follow</h2>
+      <div class="grid">
+        <a class="card" href="https://www.youtube.com/@tasulofi" target="_blank" rel="noopener"><span class="ic">YT</span><span class="nm">YouTube<span class="sub">@tasulofi</span></span></a>
+        <a class="card" href="https://www.instagram.com/tasulofi" target="_blank" rel="noopener"><span class="ic">IG</span><span class="nm">Instagram<span class="sub">@tasulofi</span></span></a>
+        <a class="card" href="https://www.facebook.com/tasulofi" target="_blank" rel="noopener"><span class="ic">f</span><span class="nm">Facebook<span class="sub">@tasulofi</span></span></a>
+        <a class="card" href="https://www.threads.com/@tasulofi" target="_blank" rel="noopener"><span class="ic">@</span><span class="nm">Threads<span class="sub">@tasulofi</span></span></a>
+        <a class="card" href="https://www.snapchat.com/add/tasulofi" target="_blank" rel="noopener"><span class="ic">Sc</span><span class="nm">Snapchat<span class="sub">@tasulofi</span></span></a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="about"><b>TASULOFI</b> makes lofi tracks, original songs and music videos. Put your headphones on, slow down, and let the melody do the talking. Every new release lands on all the platforms above.</div>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 TASULOFI. All rights reserved.</footer>
+</div>
+</body>
+</html>
